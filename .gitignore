@@ -1,0 +1,24 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+.DS_Store
+Thumbs.db
+*.log
+tmp/
+out.json
+/chart.html
+/feixing.html
+/bazi_chart_*.html
+
+# 生成的个人命盘与批注：含真实出生信息，禁止提交
+八字盘_*.html
+*_notes.json
+notes_*.json
+_build/
+*.bak-*

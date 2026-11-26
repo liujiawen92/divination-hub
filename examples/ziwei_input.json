@@ -1,0 +1,9 @@
+{
+  "calendar_type": "solar",
+  "birth_time": "1990-05-15 14:30",
+  "is_leap_month": false,
+  "gender": "女",
+  "late_zi_rule": "next_day",
+  "leap_month_rule": "split_15",
+  "query_year": 2026
+}

@@ -1,0 +1,12 @@
+{
+  "question_type": "示例：事业决策",
+  "question_goal": "判断本周是否适合启动合作",
+  "time_input": "2026-11-25 14:30",
+  "calendar_type": "solar",
+  "location": {
+    "country": "中国",
+    "city": "上海",
+    "timezone": "Asia/Shanghai"
+  },
+  "ruleset": "mainline-cn-v1"
+}
